@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+scipy
+scikit-learn
+pydantic
+pydantic-settings
+python-dotenv
+python-dateutil
+regex
+plotly
+sqlalchemy
+psycopg[binary]
+pytest
+pytest-cov
+ruff
