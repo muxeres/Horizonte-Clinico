@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#682070"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FAF6FC"
+textColor = "#333333"
+font = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+headingFont = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+borderColor = "#E5DBE8"
+baseRadius = "0.5rem"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
