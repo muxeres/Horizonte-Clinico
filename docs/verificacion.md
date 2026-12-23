@@ -285,3 +285,65 @@ cronológicamente en esta sección mediante Pytest.
 
 ---
 
+
+### Ejecución del 2026-12-23 00:52:33 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Código de salida: 0
+
+| Módulo | Total | Aprobadas | Fallidas | Omitidas | Pendientes | Aprobación | Duración (s) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [test_acceptance](pruebas/test_acceptance.md) | 13 | 13 | 0 | 0 | 0 | 100.00 % | 1.041296 |
+| **Total** | **13** | **13** | **0** | **0** | **0** | **100.00 %** | **1.041296** |
+
+**Conclusión:** ejecución finalizada sin fallos de pruebas.
+
+---
+
+
+### Ejecución del 2026-12-23 00:52:52 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Código de salida: 0
+
+| Módulo | Total | Aprobadas | Fallidas | Omitidas | Pendientes | Aprobación | Duración (s) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [test_acceptance](pruebas/test_acceptance.md) | 13 | 13 | 0 | 0 | 0 | 100.00 % | 0.914699 |
+| [test_context](pruebas/test_context.md) | 44 | 44 | 0 | 0 | 0 | 100.00 % | 0.383610 |
+| [test_diagnosis](pruebas/test_diagnosis.md) | 65 | 65 | 0 | 0 | 0 | 100.00 % | 0.521077 |
+| [test_extractor](pruebas/test_extractor.md) | 21 | 21 | 0 | 0 | 0 | 100.00 % | 0.537556 |
+| [test_numeric](pruebas/test_numeric.md) | 92 | 92 | 0 | 0 | 0 | 100.00 % | 0.616945 |
+| [test_patterns](pruebas/test_patterns.md) | 29 | 29 | 0 | 0 | 0 | 100.00 % | 0.120763 |
+| [test_privacy](pruebas/test_privacy.md) | 10 | 10 | 0 | 0 | 0 | 100.00 % | 0.169691 |
+| [test_temporal](pruebas/test_temporal.md) | 59 | 59 | 0 | 0 | 0 | 100.00 % | 0.238616 |
+| **Total** | **333** | **333** | **0** | **0** | **0** | **100.00 %** | **3.502957** |
+
+**Conclusión:** ejecución finalizada sin fallos de pruebas.
+
+---
+
+
+### Ejecución del 2026-12-23 00:55:58 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Código de salida: 0
+
+| Módulo | Total | Aprobadas | Fallidas | Omitidas | Pendientes | Aprobación | Duración (s) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [test_acceptance](pruebas/test_acceptance.md) | 13 | 13 | 0 | 0 | 0 | 100.00 % | 0.658400 |
+| [test_context](pruebas/test_context.md) | 44 | 44 | 0 | 0 | 0 | 100.00 % | 0.315191 |
+| [test_diagnosis](pruebas/test_diagnosis.md) | 65 | 65 | 0 | 0 | 0 | 100.00 % | 0.494214 |
+| [test_extractor](pruebas/test_extractor.md) | 21 | 21 | 0 | 0 | 0 | 100.00 % | 0.517147 |
+| [test_numeric](pruebas/test_numeric.md) | 92 | 92 | 0 | 0 | 0 | 100.00 % | 0.594654 |
+| [test_patterns](pruebas/test_patterns.md) | 29 | 29 | 0 | 0 | 0 | 100.00 % | 0.071804 |
+| [test_privacy](pruebas/test_privacy.md) | 10 | 10 | 0 | 0 | 0 | 100.00 % | 0.168567 |
+| [test_temporal](pruebas/test_temporal.md) | 59 | 59 | 0 | 0 | 0 | 100.00 % | 0.238819 |
+| **Total** | **333** | **333** | **0** | **0** | **0** | **100.00 %** | **3.058795** |
+
+**Conclusión:** ejecución finalizada sin fallos de pruebas.
+
+---
+

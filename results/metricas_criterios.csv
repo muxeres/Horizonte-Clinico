@@ -1,0 +1,8 @@
+﻿criterio,total,aciertos,errores,accuracy
+edad,30,30,0,1.0
+diagnostico,30,30,0,1.0
+hba1c,30,30,0,1.0
+embarazo,30,30,0,1.0
+renal,30,30,0,1.0
+insulina,30,30,0,1.0
+otro_estudio,30,30,0,1.0

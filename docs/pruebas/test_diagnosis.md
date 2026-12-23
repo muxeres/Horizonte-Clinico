@@ -89,3 +89,181 @@
 
 ---
 
+
+## Ejecución del 2026-12-23 00:52:52 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_diagnosis.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_diagnostico_confirmado` | APROBADA | 0.004555 |
+| 2 | `test_diagnostico_confirmado` | APROBADA | 0.003629 |
+| 3 | `test_diagnostico_confirmado` | APROBADA | 0.003214 |
+| 4 | `test_diagnostico_confirmado` | APROBADA | 0.004259 |
+| 5 | `test_diagnostico_confirmado` | APROBADA | 0.003354 |
+| 6 | `test_diagnostico_confirmado` | APROBADA | 0.004162 |
+| 7 | `test_diagnostico_confirmado` | APROBADA | 0.003023 |
+| 8 | `test_diagnostico_confirmado` | APROBADA | 0.003158 |
+| 9 | `test_diagnostico_confirmado` | APROBADA | 0.002813 |
+| 10 | `test_diagnostico_confirmado` | APROBADA | 0.002461 |
+| 11 | `test_diagnostico_confirmado` | APROBADA | 0.002470 |
+| 12 | `test_diagnostico_confirmado` | APROBADA | 0.003317 |
+| 13 | `test_diagnostico_confirmado` | APROBADA | 0.003336 |
+| 14 | `test_diagnostico_confirmado` | APROBADA | 0.005968 |
+| 15 | `test_diagnostico_no_cumple` | APROBADA | 0.003101 |
+| 16 | `test_diagnostico_no_cumple` | APROBADA | 0.004110 |
+| 17 | `test_diagnostico_no_cumple` | APROBADA | 0.002701 |
+| 18 | `test_diagnostico_no_cumple` | APROBADA | 0.003116 |
+| 19 | `test_diagnostico_no_cumple` | APROBADA | 0.003281 |
+| 20 | `test_diagnostico_no_cumple` | APROBADA | 0.004319 |
+| 21 | `test_diagnostico_no_cumple` | APROBADA | 0.003017 |
+| 22 | `test_diagnostico_no_cumple` | APROBADA | 0.002978 |
+| 23 | `test_diagnostico_no_cumple` | APROBADA | 0.002470 |
+| 24 | `test_diagnostico_no_cumple` | APROBADA | 0.003641 |
+| 25 | `test_diagnostico_incierto` | APROBADA | 0.003958 |
+| 26 | `test_diagnostico_incierto` | APROBADA | 0.002885 |
+| 27 | `test_diagnostico_incierto` | APROBADA | 0.002134 |
+| 28 | `test_diagnostico_incierto` | APROBADA | 0.005562 |
+| 29 | `test_diagnostico_incierto` | APROBADA | 0.002668 |
+| 30 | `test_diagnostico_incierto` | APROBADA | 0.002790 |
+| 31 | `test_diagnostico_incierto` | APROBADA | 0.002967 |
+| 32 | `test_diagnostico_incierto` | APROBADA | 0.002890 |
+| 33 | `test_diagnostico_incierto` | APROBADA | 0.002179 |
+| 34 | `test_diagnostico_incierto` | APROBADA | 0.004058 |
+| 35 | `test_diagnostico_incierto` | APROBADA | 0.002153 |
+| 36 | `test_diagnostico_incierto` | APROBADA | 0.003919 |
+| 37 | `test_diagnostico_incierto` | APROBADA | 0.002684 |
+| 38 | `test_diagnostico_incierto` | APROBADA | 0.004908 |
+| 39 | `test_diagnostico_incierto` | APROBADA | 0.002767 |
+| 40 | `test_diagnostico_incierto` | APROBADA | 0.006539 |
+| 41 | `test_diagnostico_incierto` | APROBADA | 0.003137 |
+| 42 | `test_fronteras_diagnostico` | APROBADA | 0.003662 |
+| 43 | `test_fronteras_diagnostico` | APROBADA | 0.003183 |
+| 44 | `test_fronteras_diagnostico` | APROBADA | 0.003211 |
+| 45 | `test_fronteras_diagnostico` | APROBADA | 0.003955 |
+| 46 | `test_fronteras_diagnostico` | APROBADA | 0.003250 |
+| 47 | `test_fronteras_diagnostico` | APROBADA | 0.002962 |
+| 48 | `test_fronteras_diagnostico` | APROBADA | 0.004760 |
+| 49 | `test_fronteras_diagnostico` | APROBADA | 0.007315 |
+| 50 | `test_fronteras_diagnostico` | APROBADA | 0.004283 |
+| 51 | `test_codificacion_diagnostica` | APROBADA | 0.003583 |
+| 52 | `test_codificacion_diagnostica` | APROBADA | 0.003196 |
+| 53 | `test_codificacion_diagnostica` | APROBADA | 0.003466 |
+| 54 | `test_codificacion_diagnostica` | APROBADA | 0.003884 |
+| 55 | `test_codificacion_diagnostica` | APROBADA | 0.006610 |
+| 56 | `test_codigo_estudio` | APROBADA | 0.002898 |
+| 57 | `test_fecha_diagnostico` | APROBADA | 0.003575 |
+| 58 | `test_fecha_consulta_independiente` | APROBADA | 0.003825 |
+| 59 | `test_edad_no_interpretada_como_antiguedad` | APROBADA | 0.002427 |
+| 60 | `test_diferenciacion_familiar` | APROBADA | 0.002561 |
+| 61 | `test_fechas_compatibles` | APROBADA | 0.003194 |
+| 62 | `test_regresion_diagnostico_original` | APROBADA | 0.086934 |
+| 63 | `test_evidencias_literales` | APROBADA | 0.058323 |
+| 64 | `test_determinismo_diagnostico` | APROBADA | 0.095414 |
+| 65 | `test_inmutabilidad_diagnostico` | APROBADA | 0.063955 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 65 |
+| Aprobadas | 65 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.521077 s |
+
+---
+
+
+## Ejecución del 2026-12-23 00:55:58 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_diagnosis.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_diagnostico_confirmado` | APROBADA | 0.002172 |
+| 2 | `test_diagnostico_confirmado` | APROBADA | 0.001908 |
+| 3 | `test_diagnostico_confirmado` | APROBADA | 0.003161 |
+| 4 | `test_diagnostico_confirmado` | APROBADA | 0.003089 |
+| 5 | `test_diagnostico_confirmado` | APROBADA | 0.002752 |
+| 6 | `test_diagnostico_confirmado` | APROBADA | 0.004202 |
+| 7 | `test_diagnostico_confirmado` | APROBADA | 0.001916 |
+| 8 | `test_diagnostico_confirmado` | APROBADA | 0.002567 |
+| 9 | `test_diagnostico_confirmado` | APROBADA | 0.004309 |
+| 10 | `test_diagnostico_confirmado` | APROBADA | 0.002221 |
+| 11 | `test_diagnostico_confirmado` | APROBADA | 0.003387 |
+| 12 | `test_diagnostico_confirmado` | APROBADA | 0.005713 |
+| 13 | `test_diagnostico_confirmado` | APROBADA | 0.002312 |
+| 14 | `test_diagnostico_confirmado` | APROBADA | 0.004361 |
+| 15 | `test_diagnostico_no_cumple` | APROBADA | 0.003247 |
+| 16 | `test_diagnostico_no_cumple` | APROBADA | 0.002594 |
+| 17 | `test_diagnostico_no_cumple` | APROBADA | 0.003759 |
+| 18 | `test_diagnostico_no_cumple` | APROBADA | 0.003058 |
+| 19 | `test_diagnostico_no_cumple` | APROBADA | 0.003217 |
+| 20 | `test_diagnostico_no_cumple` | APROBADA | 0.004932 |
+| 21 | `test_diagnostico_no_cumple` | APROBADA | 0.002251 |
+| 22 | `test_diagnostico_no_cumple` | APROBADA | 0.002994 |
+| 23 | `test_diagnostico_no_cumple` | APROBADA | 0.002886 |
+| 24 | `test_diagnostico_no_cumple` | APROBADA | 0.001706 |
+| 25 | `test_diagnostico_incierto` | APROBADA | 0.004621 |
+| 26 | `test_diagnostico_incierto` | APROBADA | 0.002179 |
+| 27 | `test_diagnostico_incierto` | APROBADA | 0.002213 |
+| 28 | `test_diagnostico_incierto` | APROBADA | 0.002050 |
+| 29 | `test_diagnostico_incierto` | APROBADA | 0.005547 |
+| 30 | `test_diagnostico_incierto` | APROBADA | 0.001987 |
+| 31 | `test_diagnostico_incierto` | APROBADA | 0.002383 |
+| 32 | `test_diagnostico_incierto` | APROBADA | 0.004446 |
+| 33 | `test_diagnostico_incierto` | APROBADA | 0.002225 |
+| 34 | `test_diagnostico_incierto` | APROBADA | 0.002604 |
+| 35 | `test_diagnostico_incierto` | APROBADA | 0.004399 |
+| 36 | `test_diagnostico_incierto` | APROBADA | 0.001846 |
+| 37 | `test_diagnostico_incierto` | APROBADA | 0.005637 |
+| 38 | `test_diagnostico_incierto` | APROBADA | 0.003218 |
+| 39 | `test_diagnostico_incierto` | APROBADA | 0.002957 |
+| 40 | `test_diagnostico_incierto` | APROBADA | 0.006834 |
+| 41 | `test_diagnostico_incierto` | APROBADA | 0.002073 |
+| 42 | `test_fronteras_diagnostico` | APROBADA | 0.003895 |
+| 43 | `test_fronteras_diagnostico` | APROBADA | 0.003654 |
+| 44 | `test_fronteras_diagnostico` | APROBADA | 0.005367 |
+| 45 | `test_fronteras_diagnostico` | APROBADA | 0.003184 |
+| 46 | `test_fronteras_diagnostico` | APROBADA | 0.003352 |
+| 47 | `test_fronteras_diagnostico` | APROBADA | 0.003310 |
+| 48 | `test_fronteras_diagnostico` | APROBADA | 0.001934 |
+| 49 | `test_fronteras_diagnostico` | APROBADA | 0.003563 |
+| 50 | `test_fronteras_diagnostico` | APROBADA | 0.003260 |
+| 51 | `test_codificacion_diagnostica` | APROBADA | 0.002789 |
+| 52 | `test_codificacion_diagnostica` | APROBADA | 0.003442 |
+| 53 | `test_codificacion_diagnostica` | APROBADA | 0.002121 |
+| 54 | `test_codificacion_diagnostica` | APROBADA | 0.005681 |
+| 55 | `test_codificacion_diagnostica` | APROBADA | 0.003858 |
+| 56 | `test_codigo_estudio` | APROBADA | 0.002068 |
+| 57 | `test_fecha_diagnostico` | APROBADA | 0.003740 |
+| 58 | `test_fecha_consulta_independiente` | APROBADA | 0.003575 |
+| 59 | `test_edad_no_interpretada_como_antiguedad` | APROBADA | 0.005378 |
+| 60 | `test_diferenciacion_familiar` | APROBADA | 0.002712 |
+| 61 | `test_fechas_compatibles` | APROBADA | 0.007381 |
+| 62 | `test_regresion_diagnostico_original` | APROBADA | 0.090487 |
+| 63 | `test_evidencias_literales` | APROBADA | 0.058274 |
+| 64 | `test_determinismo_diagnostico` | APROBADA | 0.079745 |
+| 65 | `test_inmutabilidad_diagnostico` | APROBADA | 0.059512 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 65 |
+| Aprobadas | 65 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.494214 s |
+
+---
+

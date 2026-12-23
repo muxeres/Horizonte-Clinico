@@ -116,3 +116,235 @@
 
 ---
 
+
+## Ejecución del 2026-12-23 00:52:52 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_numeric.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_conversion_decimal` | APROBADA | 0.002187 |
+| 2 | `test_conversion_decimal` | APROBADA | 0.004277 |
+| 3 | `test_conversion_decimal` | APROBADA | 0.004664 |
+| 4 | `test_conversion_decimal` | APROBADA | 0.002830 |
+| 5 | `test_conversion_decimal` | APROBADA | 0.003155 |
+| 6 | `test_conversion_decimal` | APROBADA | 0.003127 |
+| 7 | `test_conversion_decimal` | APROBADA | 0.003045 |
+| 8 | `test_conversion_decimal` | APROBADA | 0.008607 |
+| 9 | `test_conversion_decimal` | APROBADA | 0.003786 |
+| 10 | `test_conversion_decimal` | APROBADA | 0.003419 |
+| 11 | `test_conversion_decimal` | APROBADA | 0.005936 |
+| 12 | `test_normalizacion_operadores` | APROBADA | 0.003890 |
+| 13 | `test_normalizacion_operadores` | APROBADA | 0.005650 |
+| 14 | `test_normalizacion_operadores` | APROBADA | 0.003202 |
+| 15 | `test_normalizacion_operadores` | APROBADA | 0.005052 |
+| 16 | `test_normalizacion_operadores` | APROBADA | 0.002601 |
+| 17 | `test_normalizacion_operadores` | APROBADA | 0.006517 |
+| 18 | `test_normalizacion_operadores` | APROBADA | 0.004062 |
+| 19 | `test_normalizacion_operadores` | APROBADA | 0.003241 |
+| 20 | `test_normalizacion_operadores` | APROBADA | 0.004192 |
+| 21 | `test_normalizacion_operadores` | APROBADA | 0.004357 |
+| 22 | `test_normalizacion_operadores` | APROBADA | 0.006078 |
+| 23 | `test_normalizacion_operadores` | APROBADA | 0.003042 |
+| 24 | `test_normalizacion_operadores` | APROBADA | 0.004912 |
+| 25 | `test_normalizacion_operadores` | APROBADA | 0.003447 |
+| 26 | `test_normalizacion_unidades` | APROBADA | 0.006265 |
+| 27 | `test_normalizacion_unidades` | APROBADA | 0.004124 |
+| 28 | `test_normalizacion_unidades` | APROBADA | 0.004285 |
+| 29 | `test_normalizacion_unidades` | APROBADA | 0.003887 |
+| 30 | `test_normalizacion_unidades` | APROBADA | 0.003840 |
+| 31 | `test_normalizacion_unidades` | APROBADA | 0.003996 |
+| 32 | `test_extraccion_edad` | APROBADA | 0.003885 |
+| 33 | `test_extraccion_edad` | APROBADA | 0.005044 |
+| 34 | `test_extraccion_edad` | APROBADA | 0.003845 |
+| 35 | `test_extraccion_edad` | APROBADA | 0.004144 |
+| 36 | `test_extraccion_edad` | APROBADA | 0.003401 |
+| 37 | `test_extraccion_edad` | APROBADA | 0.004525 |
+| 38 | `test_extraccion_edad` | APROBADA | 0.003109 |
+| 39 | `test_extraccion_edad` | APROBADA | 0.005864 |
+| 40 | `test_extraccion_edad` | APROBADA | 0.004142 |
+| 41 | `test_extraccion_edad` | APROBADA | 0.003401 |
+| 42 | `test_extraccion_edad` | APROBADA | 0.003126 |
+| 43 | `test_extraccion_edad` | APROBADA | 0.004872 |
+| 44 | `test_extraccion_edad` | APROBADA | 0.004565 |
+| 45 | `test_extraccion_hba1c` | APROBADA | 0.003656 |
+| 46 | `test_extraccion_hba1c` | APROBADA | 0.003425 |
+| 47 | `test_extraccion_hba1c` | APROBADA | 0.003510 |
+| 48 | `test_extraccion_hba1c` | APROBADA | 0.004098 |
+| 49 | `test_extraccion_hba1c` | APROBADA | 0.004785 |
+| 50 | `test_extraccion_hba1c` | APROBADA | 0.003313 |
+| 51 | `test_extraccion_hba1c` | APROBADA | 0.004435 |
+| 52 | `test_extraccion_hba1c` | APROBADA | 0.005083 |
+| 53 | `test_extraccion_hba1c` | APROBADA | 0.004059 |
+| 54 | `test_extraccion_hba1c` | APROBADA | 0.002443 |
+| 55 | `test_extraccion_hba1c` | APROBADA | 0.004213 |
+| 56 | `test_extraccion_hba1c` | APROBADA | 0.005698 |
+| 57 | `test_extraccion_hba1c` | APROBADA | 0.004356 |
+| 58 | `test_extraccion_hba1c` | APROBADA | 0.005575 |
+| 59 | `test_extraccion_hba1c` | APROBADA | 0.002926 |
+| 60 | `test_extraccion_hba1c` | APROBADA | 0.004007 |
+| 61 | `test_extraccion_hba1c` | APROBADA | 0.003531 |
+| 62 | `test_extraccion_hba1c` | APROBADA | 0.004463 |
+| 63 | `test_extraccion_hba1c` | APROBADA | 0.003454 |
+| 64 | `test_extraccion_hba1c` | APROBADA | 0.003865 |
+| 65 | `test_extraccion_hba1c` | APROBADA | 0.005445 |
+| 66 | `test_extraccion_hba1c` | APROBADA | 0.006641 |
+| 67 | `test_extraccion_vfg` | APROBADA | 0.005326 |
+| 68 | `test_extraccion_vfg` | APROBADA | 0.006359 |
+| 69 | `test_extraccion_vfg` | APROBADA | 0.004287 |
+| 70 | `test_extraccion_vfg` | APROBADA | 0.003540 |
+| 71 | `test_extraccion_vfg` | APROBADA | 0.004810 |
+| 72 | `test_extraccion_vfg` | APROBADA | 0.002819 |
+| 73 | `test_extraccion_vfg` | APROBADA | 0.007229 |
+| 74 | `test_extraccion_vfg` | APROBADA | 0.003488 |
+| 75 | `test_extraccion_vfg` | APROBADA | 0.005547 |
+| 76 | `test_extraccion_vfg` | APROBADA | 0.004314 |
+| 77 | `test_extraccion_vfg` | APROBADA | 0.003294 |
+| 78 | `test_extraccion_vfg` | APROBADA | 0.003220 |
+| 79 | `test_extraccion_vfg` | APROBADA | 0.003297 |
+| 80 | `test_extraccion_vfg` | APROBADA | 0.004843 |
+| 81 | `test_extraccion_vfg` | APROBADA | 0.003854 |
+| 82 | `test_extraccion_vfg` | APROBADA | 0.004078 |
+| 83 | `test_extraccion_vfg` | APROBADA | 0.002689 |
+| 84 | `test_extraccion_vfg` | APROBADA | 0.003400 |
+| 85 | `test_mediciones_vacias` | APROBADA | 0.001912 |
+| 86 | `test_mediciones_contradictorias` | APROBADA | 0.002436 |
+| 87 | `test_preservacion_posiciones` | APROBADA | 0.001737 |
+| 88 | `test_regresion_etiquetas_originales` | APROBADA | 0.068620 |
+| 89 | `test_regresion_etiquetas_originales` | APROBADA | 0.019400 |
+| 90 | `test_regresion_etiquetas_originales` | APROBADA | 0.022415 |
+| 91 | `test_integridad_evidencias_originales` | APROBADA | 0.061155 |
+| 92 | `test_determinismo_numerico` | APROBADA | 0.084297 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 92 |
+| Aprobadas | 92 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.616945 s |
+
+---
+
+
+## Ejecución del 2026-12-23 00:55:58 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_numeric.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_conversion_decimal` | APROBADA | 0.001684 |
+| 2 | `test_conversion_decimal` | APROBADA | 0.002036 |
+| 3 | `test_conversion_decimal` | APROBADA | 0.002467 |
+| 4 | `test_conversion_decimal` | APROBADA | 0.002060 |
+| 5 | `test_conversion_decimal` | APROBADA | 0.002144 |
+| 6 | `test_conversion_decimal` | APROBADA | 0.004070 |
+| 7 | `test_conversion_decimal` | APROBADA | 0.002355 |
+| 8 | `test_conversion_decimal` | APROBADA | 0.005120 |
+| 9 | `test_conversion_decimal` | APROBADA | 0.002075 |
+| 10 | `test_conversion_decimal` | APROBADA | 0.002708 |
+| 11 | `test_conversion_decimal` | APROBADA | 0.003325 |
+| 12 | `test_normalizacion_operadores` | APROBADA | 0.001891 |
+| 13 | `test_normalizacion_operadores` | APROBADA | 0.002660 |
+| 14 | `test_normalizacion_operadores` | APROBADA | 0.002109 |
+| 15 | `test_normalizacion_operadores` | APROBADA | 0.006351 |
+| 16 | `test_normalizacion_operadores` | APROBADA | 0.002695 |
+| 17 | `test_normalizacion_operadores` | APROBADA | 0.001880 |
+| 18 | `test_normalizacion_operadores` | APROBADA | 0.005390 |
+| 19 | `test_normalizacion_operadores` | APROBADA | 0.009689 |
+| 20 | `test_normalizacion_operadores` | APROBADA | 0.004160 |
+| 21 | `test_normalizacion_operadores` | APROBADA | 0.004516 |
+| 22 | `test_normalizacion_operadores` | APROBADA | 0.002992 |
+| 23 | `test_normalizacion_operadores` | APROBADA | 0.003694 |
+| 24 | `test_normalizacion_operadores` | APROBADA | 0.002794 |
+| 25 | `test_normalizacion_operadores` | APROBADA | 0.002375 |
+| 26 | `test_normalizacion_unidades` | APROBADA | 0.004935 |
+| 27 | `test_normalizacion_unidades` | APROBADA | 0.001890 |
+| 28 | `test_normalizacion_unidades` | APROBADA | 0.003088 |
+| 29 | `test_normalizacion_unidades` | APROBADA | 0.004463 |
+| 30 | `test_normalizacion_unidades` | APROBADA | 0.001683 |
+| 31 | `test_normalizacion_unidades` | APROBADA | 0.005023 |
+| 32 | `test_extraccion_edad` | APROBADA | 0.003000 |
+| 33 | `test_extraccion_edad` | APROBADA | 0.001762 |
+| 34 | `test_extraccion_edad` | APROBADA | 0.004403 |
+| 35 | `test_extraccion_edad` | APROBADA | 0.003178 |
+| 36 | `test_extraccion_edad` | APROBADA | 0.002597 |
+| 37 | `test_extraccion_edad` | APROBADA | 0.004638 |
+| 38 | `test_extraccion_edad` | APROBADA | 0.002240 |
+| 39 | `test_extraccion_edad` | APROBADA | 0.002106 |
+| 40 | `test_extraccion_edad` | APROBADA | 0.004683 |
+| 41 | `test_extraccion_edad` | APROBADA | 0.002333 |
+| 42 | `test_extraccion_edad` | APROBADA | 0.002215 |
+| 43 | `test_extraccion_edad` | APROBADA | 0.005029 |
+| 44 | `test_extraccion_edad` | APROBADA | 0.002268 |
+| 45 | `test_extraccion_hba1c` | APROBADA | 0.003142 |
+| 46 | `test_extraccion_hba1c` | APROBADA | 0.004548 |
+| 47 | `test_extraccion_hba1c` | APROBADA | 0.002062 |
+| 48 | `test_extraccion_hba1c` | APROBADA | 0.003178 |
+| 49 | `test_extraccion_hba1c` | APROBADA | 0.005158 |
+| 50 | `test_extraccion_hba1c` | APROBADA | 0.002208 |
+| 51 | `test_extraccion_hba1c` | APROBADA | 0.002900 |
+| 52 | `test_extraccion_hba1c` | APROBADA | 0.006300 |
+| 53 | `test_extraccion_hba1c` | APROBADA | 0.002205 |
+| 54 | `test_extraccion_hba1c` | APROBADA | 0.004782 |
+| 55 | `test_extraccion_hba1c` | APROBADA | 0.002220 |
+| 56 | `test_extraccion_hba1c` | APROBADA | 0.002626 |
+| 57 | `test_extraccion_hba1c` | APROBADA | 0.004730 |
+| 58 | `test_extraccion_hba1c` | APROBADA | 0.001934 |
+| 59 | `test_extraccion_hba1c` | APROBADA | 0.003170 |
+| 60 | `test_extraccion_hba1c` | APROBADA | 0.005532 |
+| 61 | `test_extraccion_hba1c` | APROBADA | 0.001888 |
+| 62 | `test_extraccion_hba1c` | APROBADA | 0.003376 |
+| 63 | `test_extraccion_hba1c` | APROBADA | 0.005463 |
+| 64 | `test_extraccion_hba1c` | APROBADA | 0.002318 |
+| 65 | `test_extraccion_hba1c` | APROBADA | 0.004041 |
+| 66 | `test_extraccion_hba1c` | APROBADA | 0.002336 |
+| 67 | `test_extraccion_vfg` | APROBADA | 0.002910 |
+| 68 | `test_extraccion_vfg` | APROBADA | 0.004774 |
+| 69 | `test_extraccion_vfg` | APROBADA | 0.002038 |
+| 70 | `test_extraccion_vfg` | APROBADA | 0.002478 |
+| 71 | `test_extraccion_vfg` | APROBADA | 0.003482 |
+| 72 | `test_extraccion_vfg` | APROBADA | 0.003600 |
+| 73 | `test_extraccion_vfg` | APROBADA | 0.003685 |
+| 74 | `test_extraccion_vfg` | APROBADA | 0.003408 |
+| 75 | `test_extraccion_vfg` | APROBADA | 0.002881 |
+| 76 | `test_extraccion_vfg` | APROBADA | 0.004350 |
+| 77 | `test_extraccion_vfg` | APROBADA | 0.004118 |
+| 78 | `test_extraccion_vfg` | APROBADA | 0.002074 |
+| 79 | `test_extraccion_vfg` | APROBADA | 0.003343 |
+| 80 | `test_extraccion_vfg` | APROBADA | 0.003013 |
+| 81 | `test_extraccion_vfg` | APROBADA | 0.002225 |
+| 82 | `test_extraccion_vfg` | APROBADA | 0.004107 |
+| 83 | `test_extraccion_vfg` | APROBADA | 0.003449 |
+| 84 | `test_extraccion_vfg` | APROBADA | 0.004176 |
+| 85 | `test_mediciones_vacias` | APROBADA | 0.001927 |
+| 86 | `test_mediciones_contradictorias` | APROBADA | 0.001930 |
+| 87 | `test_preservacion_posiciones` | APROBADA | 0.001588 |
+| 88 | `test_regresion_etiquetas_originales` | APROBADA | 0.109859 |
+| 89 | `test_regresion_etiquetas_originales` | APROBADA | 0.035172 |
+| 90 | `test_regresion_etiquetas_originales` | APROBADA | 0.023259 |
+| 91 | `test_integridad_evidencias_originales` | APROBADA | 0.079305 |
+| 92 | `test_determinismo_numerico` | APROBADA | 0.060613 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 92 |
+| Aprobadas | 92 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.594654 s |
+
+---
+

@@ -53,3 +53,109 @@
 
 ---
 
+
+## Ejecución del 2026-12-23 00:52:52 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_patterns.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_reconocimiento_patrones` | APROBADA | 0.002069 |
+| 2 | `test_reconocimiento_patrones` | APROBADA | 0.003585 |
+| 3 | `test_reconocimiento_patrones` | APROBADA | 0.002299 |
+| 4 | `test_reconocimiento_patrones` | APROBADA | 0.003622 |
+| 5 | `test_reconocimiento_patrones` | APROBADA | 0.003163 |
+| 6 | `test_reconocimiento_patrones` | APROBADA | 0.003477 |
+| 7 | `test_reconocimiento_patrones` | APROBADA | 0.004365 |
+| 8 | `test_reconocimiento_patrones` | APROBADA | 0.008893 |
+| 9 | `test_reconocimiento_patrones` | APROBADA | 0.003820 |
+| 10 | `test_reconocimiento_patrones` | APROBADA | 0.003708 |
+| 11 | `test_reconocimiento_patrones` | APROBADA | 0.004408 |
+| 12 | `test_reconocimiento_patrones` | APROBADA | 0.003621 |
+| 13 | `test_reconocimiento_patrones` | APROBADA | 0.005430 |
+| 14 | `test_reconocimiento_patrones` | APROBADA | 0.005210 |
+| 15 | `test_reconocimiento_patrones` | APROBADA | 0.003681 |
+| 16 | `test_reconocimiento_patrones` | APROBADA | 0.004605 |
+| 17 | `test_reconocimiento_patrones` | APROBADA | 0.004740 |
+| 18 | `test_reconocimiento_patrones` | APROBADA | 0.008517 |
+| 19 | `test_reconocimiento_patrones` | APROBADA | 0.003598 |
+| 20 | `test_reconocimiento_patrones` | APROBADA | 0.004219 |
+| 21 | `test_reconocimiento_patrones` | APROBADA | 0.003384 |
+| 22 | `test_reconocimiento_patrones` | APROBADA | 0.004549 |
+| 23 | `test_extraccion_edad` | APROBADA | 0.002471 |
+| 24 | `test_extraccion_hba1c` | APROBADA | 0.004020 |
+| 25 | `test_extraccion_vfg` | APROBADA | 0.001798 |
+| 26 | `test_diferenciacion_diabetes_tipo_1` | APROBADA | 0.011795 |
+| 27 | `test_diferenciacion_diabetes_tipo_2` | APROBADA | 0.001737 |
+| 28 | `test_hba1c_sin_valor` | APROBADA | 0.001912 |
+| 29 | `test_preservacion_decimal` | APROBADA | 0.002065 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 29 |
+| Aprobadas | 29 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.120763 s |
+
+---
+
+
+## Ejecución del 2026-12-23 00:55:58 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_patterns.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_reconocimiento_patrones` | APROBADA | 0.001523 |
+| 2 | `test_reconocimiento_patrones` | APROBADA | 0.001926 |
+| 3 | `test_reconocimiento_patrones` | APROBADA | 0.002576 |
+| 4 | `test_reconocimiento_patrones` | APROBADA | 0.002259 |
+| 5 | `test_reconocimiento_patrones` | APROBADA | 0.002858 |
+| 6 | `test_reconocimiento_patrones` | APROBADA | 0.002378 |
+| 7 | `test_reconocimiento_patrones` | APROBADA | 0.001967 |
+| 8 | `test_reconocimiento_patrones` | APROBADA | 0.002911 |
+| 9 | `test_reconocimiento_patrones` | APROBADA | 0.002499 |
+| 10 | `test_reconocimiento_patrones` | APROBADA | 0.003139 |
+| 11 | `test_reconocimiento_patrones` | APROBADA | 0.005109 |
+| 12 | `test_reconocimiento_patrones` | APROBADA | 0.003120 |
+| 13 | `test_reconocimiento_patrones` | APROBADA | 0.002301 |
+| 14 | `test_reconocimiento_patrones` | APROBADA | 0.002724 |
+| 15 | `test_reconocimiento_patrones` | APROBADA | 0.002092 |
+| 16 | `test_reconocimiento_patrones` | APROBADA | 0.004505 |
+| 17 | `test_reconocimiento_patrones` | APROBADA | 0.001845 |
+| 18 | `test_reconocimiento_patrones` | APROBADA | 0.002087 |
+| 19 | `test_reconocimiento_patrones` | APROBADA | 0.003695 |
+| 20 | `test_reconocimiento_patrones` | APROBADA | 0.002550 |
+| 21 | `test_reconocimiento_patrones` | APROBADA | 0.001406 |
+| 22 | `test_reconocimiento_patrones` | APROBADA | 0.001655 |
+| 23 | `test_extraccion_edad` | APROBADA | 0.001430 |
+| 24 | `test_extraccion_hba1c` | APROBADA | 0.001960 |
+| 25 | `test_extraccion_vfg` | APROBADA | 0.002338 |
+| 26 | `test_diferenciacion_diabetes_tipo_1` | APROBADA | 0.001533 |
+| 27 | `test_diferenciacion_diabetes_tipo_2` | APROBADA | 0.002747 |
+| 28 | `test_hba1c_sin_valor` | APROBADA | 0.002576 |
+| 29 | `test_preservacion_decimal` | APROBADA | 0.002096 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 29 |
+| Aprobadas | 29 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.071804 s |
+
+---
+

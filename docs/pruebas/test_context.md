@@ -68,3 +68,139 @@
 
 ---
 
+
+## Ejecución del 2026-12-23 00:52:52 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_context.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_contexto_insulina` | APROBADA | 0.005510 |
+| 2 | `test_contexto_insulina` | APROBADA | 0.007219 |
+| 3 | `test_contexto_insulina` | APROBADA | 0.010376 |
+| 4 | `test_contexto_insulina` | APROBADA | 0.005170 |
+| 5 | `test_contexto_insulina` | APROBADA | 0.003999 |
+| 6 | `test_contexto_insulina` | APROBADA | 0.004866 |
+| 7 | `test_contexto_insulina` | APROBADA | 0.003435 |
+| 8 | `test_contexto_insulina` | APROBADA | 0.005952 |
+| 9 | `test_contexto_insulina` | APROBADA | 0.003226 |
+| 10 | `test_contexto_insulina` | APROBADA | 0.003512 |
+| 11 | `test_contexto_insulina` | APROBADA | 0.002492 |
+| 12 | `test_contexto_insulina` | APROBADA | 0.004872 |
+| 13 | `test_contexto_insulina` | APROBADA | 0.004956 |
+| 14 | `test_contexto_insulina` | APROBADA | 0.002928 |
+| 15 | `test_contexto_insulina` | APROBADA | 0.005080 |
+| 16 | `test_contexto_insulina` | APROBADA | 0.003200 |
+| 17 | `test_contexto_insulina` | APROBADA | 0.003219 |
+| 18 | `test_contexto_insulina` | APROBADA | 0.004210 |
+| 19 | `test_contexto_insulina` | APROBADA | 0.004274 |
+| 20 | `test_contexto_insulina` | APROBADA | 0.004581 |
+| 21 | `test_contexto_insulina` | APROBADA | 0.003471 |
+| 22 | `test_contexto_insulina` | APROBADA | 0.002502 |
+| 23 | `test_contexto_insulina` | APROBADA | 0.004895 |
+| 24 | `test_contexto_insulina` | APROBADA | 0.002376 |
+| 25 | `test_contexto_insulina` | APROBADA | 0.003497 |
+| 26 | `test_contexto_insulina` | APROBADA | 0.003040 |
+| 27 | `test_contexto_embarazo` | APROBADA | 0.005385 |
+| 28 | `test_contexto_embarazo` | APROBADA | 0.003993 |
+| 29 | `test_contexto_embarazo` | APROBADA | 0.003881 |
+| 30 | `test_contexto_embarazo` | APROBADA | 0.002984 |
+| 31 | `test_contexto_embarazo` | APROBADA | 0.004102 |
+| 32 | `test_contexto_embarazo` | APROBADA | 0.002720 |
+| 33 | `test_contexto_estudios` | APROBADA | 0.003726 |
+| 34 | `test_contexto_estudios` | APROBADA | 0.003626 |
+| 35 | `test_contexto_estudios` | APROBADA | 0.004645 |
+| 36 | `test_contexto_estudios` | APROBADA | 0.005566 |
+| 37 | `test_texto_vacio` | APROBADA | 0.002841 |
+| 38 | `test_lista_vacia` | APROBADA | 0.003276 |
+| 39 | `test_preservacion_evidencia` | APROBADA | 0.001813 |
+| 40 | `test_posiciones_originales` | APROBADA | 0.001954 |
+| 41 | `test_separacion_oraciones` | APROBADA | 0.001974 |
+| 42 | `test_preservacion_decimales` | APROBADA | 0.002028 |
+| 43 | `test_integridad_notas_originales` | APROBADA | 0.143425 |
+| 44 | `test_determinismo` | APROBADA | 0.072814 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 44 |
+| Aprobadas | 44 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.383610 s |
+
+---
+
+
+## Ejecución del 2026-12-23 00:55:58 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_context.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_contexto_insulina` | APROBADA | 0.002388 |
+| 2 | `test_contexto_insulina` | APROBADA | 0.003611 |
+| 3 | `test_contexto_insulina` | APROBADA | 0.002664 |
+| 4 | `test_contexto_insulina` | APROBADA | 0.003124 |
+| 5 | `test_contexto_insulina` | APROBADA | 0.003352 |
+| 6 | `test_contexto_insulina` | APROBADA | 0.001701 |
+| 7 | `test_contexto_insulina` | APROBADA | 0.002714 |
+| 8 | `test_contexto_insulina` | APROBADA | 0.004905 |
+| 9 | `test_contexto_insulina` | APROBADA | 0.002720 |
+| 10 | `test_contexto_insulina` | APROBADA | 0.004894 |
+| 11 | `test_contexto_insulina` | APROBADA | 0.001929 |
+| 12 | `test_contexto_insulina` | APROBADA | 0.002140 |
+| 13 | `test_contexto_insulina` | APROBADA | 0.004470 |
+| 14 | `test_contexto_insulina` | APROBADA | 0.002803 |
+| 15 | `test_contexto_insulina` | APROBADA | 0.006647 |
+| 16 | `test_contexto_insulina` | APROBADA | 0.002898 |
+| 17 | `test_contexto_insulina` | APROBADA | 0.002670 |
+| 18 | `test_contexto_insulina` | APROBADA | 0.006197 |
+| 19 | `test_contexto_insulina` | APROBADA | 0.002715 |
+| 20 | `test_contexto_insulina` | APROBADA | 0.003038 |
+| 21 | `test_contexto_insulina` | APROBADA | 0.003232 |
+| 22 | `test_contexto_insulina` | APROBADA | 0.002374 |
+| 23 | `test_contexto_insulina` | APROBADA | 0.003294 |
+| 24 | `test_contexto_insulina` | APROBADA | 0.003407 |
+| 25 | `test_contexto_insulina` | APROBADA | 0.002069 |
+| 26 | `test_contexto_insulina` | APROBADA | 0.006346 |
+| 27 | `test_contexto_embarazo` | APROBADA | 0.002993 |
+| 28 | `test_contexto_embarazo` | APROBADA | 0.001880 |
+| 29 | `test_contexto_embarazo` | APROBADA | 0.001851 |
+| 30 | `test_contexto_embarazo` | APROBADA | 0.003399 |
+| 31 | `test_contexto_embarazo` | APROBADA | 0.002670 |
+| 32 | `test_contexto_embarazo` | APROBADA | 0.002101 |
+| 33 | `test_contexto_estudios` | APROBADA | 0.003166 |
+| 34 | `test_contexto_estudios` | APROBADA | 0.002426 |
+| 35 | `test_contexto_estudios` | APROBADA | 0.001929 |
+| 36 | `test_contexto_estudios` | APROBADA | 0.002045 |
+| 37 | `test_texto_vacio` | APROBADA | 0.002896 |
+| 38 | `test_lista_vacia` | APROBADA | 0.001793 |
+| 39 | `test_preservacion_evidencia` | APROBADA | 0.001249 |
+| 40 | `test_posiciones_originales` | APROBADA | 0.001440 |
+| 41 | `test_separacion_oraciones` | APROBADA | 0.002110 |
+| 42 | `test_preservacion_decimales` | APROBADA | 0.002283 |
+| 43 | `test_integridad_notas_originales` | APROBADA | 0.137807 |
+| 44 | `test_determinismo` | APROBADA | 0.052853 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 44 |
+| Aprobadas | 44 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.315191 s |
+
+---
+
