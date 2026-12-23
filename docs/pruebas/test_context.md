@@ -272,3 +272,71 @@
 
 ---
 
+
+## Ejecución del 2026-12-23 01:42:51 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_context.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_contexto_insulina` | APROBADA | 0.003130 |
+| 2 | `test_contexto_insulina` | APROBADA | 0.005545 |
+| 3 | `test_contexto_insulina` | APROBADA | 0.002103 |
+| 4 | `test_contexto_insulina` | APROBADA | 0.004817 |
+| 5 | `test_contexto_insulina` | APROBADA | 0.002480 |
+| 6 | `test_contexto_insulina` | APROBADA | 0.004316 |
+| 7 | `test_contexto_insulina` | APROBADA | 0.003581 |
+| 8 | `test_contexto_insulina` | APROBADA | 0.002154 |
+| 9 | `test_contexto_insulina` | APROBADA | 0.004472 |
+| 10 | `test_contexto_insulina` | APROBADA | 0.003257 |
+| 11 | `test_contexto_insulina` | APROBADA | 0.006211 |
+| 12 | `test_contexto_insulina` | APROBADA | 0.003839 |
+| 13 | `test_contexto_insulina` | APROBADA | 0.004550 |
+| 14 | `test_contexto_insulina` | APROBADA | 0.003021 |
+| 15 | `test_contexto_insulina` | APROBADA | 0.004347 |
+| 16 | `test_contexto_insulina` | APROBADA | 0.004333 |
+| 17 | `test_contexto_insulina` | APROBADA | 0.005406 |
+| 18 | `test_contexto_insulina` | APROBADA | 0.003955 |
+| 19 | `test_contexto_insulina` | APROBADA | 0.002803 |
+| 20 | `test_contexto_insulina` | APROBADA | 0.004159 |
+| 21 | `test_contexto_insulina` | APROBADA | 0.004870 |
+| 22 | `test_contexto_insulina` | APROBADA | 0.004063 |
+| 23 | `test_contexto_insulina` | APROBADA | 0.005147 |
+| 24 | `test_contexto_insulina` | APROBADA | 0.004649 |
+| 25 | `test_contexto_insulina` | APROBADA | 0.003634 |
+| 26 | `test_contexto_insulina` | APROBADA | 0.005411 |
+| 27 | `test_contexto_embarazo` | APROBADA | 0.005129 |
+| 28 | `test_contexto_embarazo` | APROBADA | 0.004212 |
+| 29 | `test_contexto_embarazo` | APROBADA | 0.004598 |
+| 30 | `test_contexto_embarazo` | APROBADA | 0.003888 |
+| 31 | `test_contexto_embarazo` | APROBADA | 0.009104 |
+| 32 | `test_contexto_embarazo` | APROBADA | 0.002078 |
+| 33 | `test_contexto_estudios` | APROBADA | 0.005948 |
+| 34 | `test_contexto_estudios` | APROBADA | 0.003197 |
+| 35 | `test_contexto_estudios` | APROBADA | 0.002037 |
+| 36 | `test_contexto_estudios` | APROBADA | 0.001898 |
+| 37 | `test_texto_vacio` | APROBADA | 0.002900 |
+| 38 | `test_lista_vacia` | APROBADA | 0.001585 |
+| 39 | `test_preservacion_evidencia` | APROBADA | 0.002679 |
+| 40 | `test_posiciones_originales` | APROBADA | 0.003429 |
+| 41 | `test_separacion_oraciones` | APROBADA | 0.003498 |
+| 42 | `test_preservacion_decimales` | APROBADA | 0.002630 |
+| 43 | `test_integridad_notas_originales` | APROBADA | 0.175337 |
+| 44 | `test_determinismo` | APROBADA | 0.062858 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 44 |
+| Aprobadas | 44 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.403260 s |
+
+---
+

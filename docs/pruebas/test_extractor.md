@@ -180,3 +180,48 @@
 
 ---
 
+
+## Ejecución del 2026-12-23 01:42:51 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_extractor.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_total_notas` | APROBADA | 0.181656 |
+| 2 | `test_total_etiquetas` | APROBADA | 0.011959 |
+| 3 | `test_integridad_referencial` | APROBADA | 0.002291 |
+| 4 | `test_estructura_resultados` | APROBADA | 0.002387 |
+| 5 | `test_estados_validos` | APROBADA | 0.002746 |
+| 6 | `test_criterios_contra_etiquetas` | APROBADA | 0.002530 |
+| 7 | `test_criterios_contra_etiquetas` | APROBADA | 0.002908 |
+| 8 | `test_criterios_contra_etiquetas` | APROBADA | 0.001917 |
+| 9 | `test_criterios_contra_etiquetas` | APROBADA | 0.003627 |
+| 10 | `test_criterios_contra_etiquetas` | APROBADA | 0.002644 |
+| 11 | `test_criterios_contra_etiquetas` | APROBADA | 0.004021 |
+| 12 | `test_criterios_contra_etiquetas` | APROBADA | 0.002764 |
+| 13 | `test_evidencias_literales` | APROBADA | 0.004965 |
+| 14 | `test_evidencia_obligatoria` | APROBADA | 0.003015 |
+| 15 | `test_privacidad_evidencias` | APROBADA | 0.004956 |
+| 16 | `test_ca4_hba1c_ausente` | APROBADA | 0.001784 |
+| 17 | `test_ca5_uso_insulina` | APROBADA | 0.002472 |
+| 18 | `test_negacion_insulina` | APROBADA | 0.006471 |
+| 19 | `test_embarazo_no_aplica` | APROBADA | 0.012652 |
+| 20 | `test_extraccion_determinista` | APROBADA | 0.231998 |
+| 21 | `test_inmutabilidad_notas` | APROBADA | 0.180793 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 21 |
+| Aprobadas | 21 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.670555 s |
+
+---
+

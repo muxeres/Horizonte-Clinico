@@ -1,2 +1,21 @@
+.env
+.env.*
+!.env.example
 
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+.coverage
+htmlcov/
+.pytest_cache/
+__pycache__/
+.venv/
+
+.streamlit/secrets.toml
 data/raw/
+logs-*.txt
+*.db
+*.zip

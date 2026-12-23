@@ -1,3 +1,21 @@
+Horizonte Clínico implementa un asistente de preselección de pacientes mediante procesamiento de lenguaje natural basado en reglas, análisis contextual, interpretación temporal y validación de evidencias textuales.
+
+La arquitectura separa la extracción de información del motor de elegibilidad, incorpora protección de identificadores personales y permite registrar las decisiones del médico tratante.
+
+La evaluación sobre las 30 notas etiquetadas obtuvo un F1 macro de 1,0000 frente a 0,2063 del clasificador de referencia. Los diez candidatos fueron identificados correctamente, sin descartes incorrectos. Se verificaron 210 criterios individuales y se ejecutaron satisfactoriamente 333 pruebas automatizadas en una de las ejecuciones de validación.
+
+Se utilizó IA generativa como apoyo durante el análisis del corpus ficticio, diseño, programación, pruebas y documentación. El procesamiento operativo se realiza localmente, sin servicios de inferencia pagados.
+
+Los resultados corresponden al conjunto utilizado durante el desarrollo y requieren validación independiente. La decisión clínica definitiva permanece bajo supervisión humana.
+
+El repositorio incluye la arquitectura, instrucciones de ejecución, métricas, matrices de confusión, análisis de errores y limitaciones.
+
+At.te
+
+Carola J. Guerrero Luco :-)
+
+
+
 # Horizonte Clínico
 
 Asistente de preselección de pacientes para estudios clínicos
