@@ -347,3 +347,29 @@ cronológicamente en esta sección mediante Pytest.
 
 ---
 
+
+### Ejecución del 2026-12-23 00:58:24 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Código de salida: 0
+
+| Módulo | Total | Aprobadas | Fallidas | Omitidas | Pendientes | Aprobación | Duración (s) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [test_acceptance](pruebas/test_acceptance.md) | 13 | 13 | 0 | 0 | 0 | 100.00 % | 0.908312 |
+| [test_context](pruebas/test_context.md) | 44 | 44 | 0 | 0 | 0 | 100.00 % | 0.350270 |
+| [test_diagnosis](pruebas/test_diagnosis.md) | 65 | 65 | 0 | 0 | 0 | 100.00 % | 0.507232 |
+| [test_eligibility](pruebas/test_eligibility.md) | 19 | 19 | 0 | 0 | 0 | 100.00 % | 0.049479 |
+| [test_evidence](pruebas/test_evidence.md) | 13 | 13 | 0 | 0 | 0 | 100.00 % | 0.610322 |
+| [test_extractor](pruebas/test_extractor.md) | 21 | 21 | 0 | 0 | 0 | 100.00 % | 0.549993 |
+| [test_notifications](pruebas/test_notifications.md) | 12 | 12 | 0 | 0 | 0 | 100.00 % | 0.269146 |
+| [test_numeric](pruebas/test_numeric.md) | 92 | 92 | 0 | 0 | 0 | 100.00 % | 0.572685 |
+| [test_patterns](pruebas/test_patterns.md) | 29 | 29 | 0 | 0 | 0 | 100.00 % | 0.097809 |
+| [test_privacy](pruebas/test_privacy.md) | 10 | 10 | 0 | 0 | 0 | 100.00 % | 0.192415 |
+| [test_temporal](pruebas/test_temporal.md) | 59 | 59 | 0 | 0 | 0 | 100.00 % | 0.209347 |
+| **Total** | **377** | **377** | **0** | **0** | **0** | **100.00 %** | **4.317010** |
+
+**Conclusión:** ejecución finalizada sin fallos de pruebas.
+
+---
+

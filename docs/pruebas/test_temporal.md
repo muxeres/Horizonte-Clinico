@@ -249,3 +249,86 @@
 
 ---
 
+
+## Ejecución del 2026-12-23 00:58:24 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_temporal.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_fecha_referencia` | APROBADA | 0.001662 |
+| 2 | `test_conversion_cantidades` | APROBADA | 0.002374 |
+| 3 | `test_conversion_cantidades` | APROBADA | 0.006297 |
+| 4 | `test_conversion_cantidades` | APROBADA | 0.007411 |
+| 5 | `test_conversion_cantidades` | APROBADA | 0.003983 |
+| 6 | `test_conversion_cantidades` | APROBADA | 0.002948 |
+| 7 | `test_conversion_cantidades` | APROBADA | 0.003634 |
+| 8 | `test_conversion_cantidades` | APROBADA | 0.003051 |
+| 9 | `test_conversion_cantidades` | APROBADA | 0.002915 |
+| 10 | `test_fechas_absolutas` | APROBADA | 0.004340 |
+| 11 | `test_fechas_absolutas` | APROBADA | 0.002460 |
+| 12 | `test_fechas_absolutas` | APROBADA | 0.004034 |
+| 13 | `test_fechas_absolutas` | APROBADA | 0.002644 |
+| 14 | `test_fechas_absolutas` | APROBADA | 0.003221 |
+| 15 | `test_fechas_absolutas` | APROBADA | 0.003388 |
+| 16 | `test_fechas_absolutas` | APROBADA | 0.003280 |
+| 17 | `test_fechas_absolutas` | APROBADA | 0.003862 |
+| 18 | `test_fechas_absolutas` | APROBADA | 0.003948 |
+| 19 | `test_fechas_relativas` | APROBADA | 0.002935 |
+| 20 | `test_fechas_relativas` | APROBADA | 0.002832 |
+| 21 | `test_fechas_relativas` | APROBADA | 0.005778 |
+| 22 | `test_fechas_relativas` | APROBADA | 0.003215 |
+| 23 | `test_fechas_relativas` | APROBADA | 0.005197 |
+| 24 | `test_fechas_relativas` | APROBADA | 0.003543 |
+| 25 | `test_fechas_relativas` | APROBADA | 0.004512 |
+| 26 | `test_fechas_relativas` | APROBADA | 0.003525 |
+| 27 | `test_antiguedad_diagnostico` | APROBADA | 0.003229 |
+| 28 | `test_antiguedad_diagnostico` | APROBADA | 0.003644 |
+| 29 | `test_antiguedad_diagnostico` | APROBADA | 0.003937 |
+| 30 | `test_antiguedad_diagnostico` | APROBADA | 0.003054 |
+| 31 | `test_antiguedad_diagnostico` | APROBADA | 0.003288 |
+| 32 | `test_antiguedad_diagnostico` | APROBADA | 0.006604 |
+| 33 | `test_antiguedad_diagnostico` | APROBADA | 0.002862 |
+| 34 | `test_antiguedad_diagnostico` | APROBADA | 0.002591 |
+| 35 | `test_antiguedad_diagnostico` | APROBADA | 0.004403 |
+| 36 | `test_antiguedad_diagnostico` | APROBADA | 0.003473 |
+| 37 | `test_antiguedad_diagnostico` | APROBADA | 0.003649 |
+| 38 | `test_antiguedad_diagnostico` | APROBADA | 0.004487 |
+| 39 | `test_antiguedad_diagnostico` | APROBADA | 0.002499 |
+| 40 | `test_antiguedad_diagnostico` | APROBADA | 0.003991 |
+| 41 | `test_participacion_reciente` | APROBADA | 0.003040 |
+| 42 | `test_participacion_reciente` | APROBADA | 0.004291 |
+| 43 | `test_participacion_reciente` | APROBADA | 0.003402 |
+| 44 | `test_participacion_reciente` | APROBADA | 0.003209 |
+| 45 | `test_participacion_reciente` | APROBADA | 0.004652 |
+| 46 | `test_participacion_reciente` | APROBADA | 0.003383 |
+| 47 | `test_participacion_reciente` | APROBADA | 0.005007 |
+| 48 | `test_participacion_reciente` | APROBADA | 0.002483 |
+| 49 | `test_participacion_reciente` | APROBADA | 0.002888 |
+| 50 | `test_participacion_reciente` | APROBADA | 0.005746 |
+| 51 | `test_participacion_reciente` | APROBADA | 0.002546 |
+| 52 | `test_fechas_invalidas` | APROBADA | 0.003151 |
+| 53 | `test_fechas_invalidas` | APROBADA | 0.003051 |
+| 54 | `test_fechas_invalidas` | APROBADA | 0.002266 |
+| 55 | `test_fechas_invalidas` | APROBADA | 0.002190 |
+| 56 | `test_fechas_invalidas` | APROBADA | 0.002569 |
+| 57 | `test_fechas_invalidas` | APROBADA | 0.002004 |
+| 58 | `test_determinismo_temporal` | APROBADA | 0.002869 |
+| 59 | `test_preservacion_evidencia` | APROBADA | 0.001897 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 59 |
+| Aprobadas | 59 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.209347 s |
+
+---
+

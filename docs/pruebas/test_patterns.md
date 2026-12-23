@@ -159,3 +159,56 @@
 
 ---
 
+
+## Ejecución del 2026-12-23 00:58:24 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_patterns.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_reconocimiento_patrones` | APROBADA | 0.003546 |
+| 2 | `test_reconocimiento_patrones` | APROBADA | 0.009141 |
+| 3 | `test_reconocimiento_patrones` | APROBADA | 0.004261 |
+| 4 | `test_reconocimiento_patrones` | APROBADA | 0.007323 |
+| 5 | `test_reconocimiento_patrones` | APROBADA | 0.004421 |
+| 6 | `test_reconocimiento_patrones` | APROBADA | 0.002508 |
+| 7 | `test_reconocimiento_patrones` | APROBADA | 0.003752 |
+| 8 | `test_reconocimiento_patrones` | APROBADA | 0.002383 |
+| 9 | `test_reconocimiento_patrones` | APROBADA | 0.004362 |
+| 10 | `test_reconocimiento_patrones` | APROBADA | 0.003698 |
+| 11 | `test_reconocimiento_patrones` | APROBADA | 0.002284 |
+| 12 | `test_reconocimiento_patrones` | APROBADA | 0.004017 |
+| 13 | `test_reconocimiento_patrones` | APROBADA | 0.002580 |
+| 14 | `test_reconocimiento_patrones` | APROBADA | 0.002929 |
+| 15 | `test_reconocimiento_patrones` | APROBADA | 0.003008 |
+| 16 | `test_reconocimiento_patrones` | APROBADA | 0.002832 |
+| 17 | `test_reconocimiento_patrones` | APROBADA | 0.002471 |
+| 18 | `test_reconocimiento_patrones` | APROBADA | 0.003922 |
+| 19 | `test_reconocimiento_patrones` | APROBADA | 0.003057 |
+| 20 | `test_reconocimiento_patrones` | APROBADA | 0.003526 |
+| 21 | `test_reconocimiento_patrones` | APROBADA | 0.003598 |
+| 22 | `test_reconocimiento_patrones` | APROBADA | 0.003113 |
+| 23 | `test_extraccion_edad` | APROBADA | 0.002551 |
+| 24 | `test_extraccion_hba1c` | APROBADA | 0.002355 |
+| 25 | `test_extraccion_vfg` | APROBADA | 0.001909 |
+| 26 | `test_diferenciacion_diabetes_tipo_1` | APROBADA | 0.002383 |
+| 27 | `test_diferenciacion_diabetes_tipo_2` | APROBADA | 0.001570 |
+| 28 | `test_hba1c_sin_valor` | APROBADA | 0.002098 |
+| 29 | `test_preservacion_decimal` | APROBADA | 0.002212 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 29 |
+| Aprobadas | 29 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.097809 s |
+
+---
+

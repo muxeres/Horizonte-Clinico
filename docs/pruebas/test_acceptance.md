@@ -111,3 +111,40 @@
 
 ---
 
+
+## Ejecución del 2026-12-23 00:58:24 UTC
+
+- Python: 3.15.3
+- Pytest: 9.2.0
+- Archivo: `tests/test_acceptance.py`
+
+| Nº | Prueba | Estado | Duración (s) |
+|---:|---|---|---:|
+| 1 | `test_integridad_pipeline` | APROBADA | 0.306730 |
+| 2 | `test_integridad_etiquetas` | APROBADA | 0.021862 |
+| 3 | `test_ca1_proteccion_candidatos` | APROBADA | 0.002504 |
+| 4 | `test_ca2_evidencias_literales` | APROBADA | 0.076626 |
+| 5 | `test_ca3_privacidad` | APROBADA | 0.103801 |
+| 6 | `test_ca4_hba1c_ausente` | APROBADA | 0.003888 |
+| 7 | `test_ca5_insulina` | APROBADA | 0.004001 |
+| 8 | `test_ca6_avisos_medicos` | APROBADA | 0.011884 |
+| 9 | `test_evidencias_obligatorias` | APROBADA | 0.003683 |
+| 10 | `test_resumen_pipeline` | APROBADA | 0.003536 |
+| 11 | `test_determinismo_pipeline` | APROBADA | 0.191735 |
+| 12 | `test_inmutabilidad_pipeline` | APROBADA | 0.176733 |
+| 13 | `test_comparacion_clasificacion` | APROBADA | 0.001332 |
+
+### Resumen de resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Total | 13 |
+| Aprobadas | 13 |
+| Fallidas | 0 |
+| Omitidas | 0 |
+| Pendientes | 0 |
+| Aprobación | 100.00 % |
+| Duración acumulada | 0.908312 s |
+
+---
+
